@@ -75,7 +75,7 @@ simultáneas), registra la venta y descuenta el stock. |
 El mismo número puede significar cosas distintas según el procedimiento.
 
 | Procedimiento |	Código |	Significado |
-|---|---|
+|---|---|---|
 | todos |	0 |	Éxito. |
 | compra, venta	| -1 |	Cantidad inválida. |
 | compra |	-2 |	Precio unitario inválido. |
