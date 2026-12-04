@@ -70,7 +70,7 @@ values
 (3, '7790000000123', 'Manteca La Serenisima 200g', 5210.00),
 (3, '7790000006723', 'Jamon Cocido Feteado 150g', 3700.00),
 (3, '7790000001122', 'Yogur Griego Yogurisimo 300g', 5405.00),
-(7, '7790000000019', 'Pan de Salvado Carrefuor', 4886.10),
+(7, '7790000000019', 'Pan de Salvado Carrefour', 4886.10),
 (7, '7790000000377', 'Medialunas con manteca x 12u', 5280.00);
 
 -- insertamos los productos de los proveedores ya aobtenidos.
@@ -87,7 +87,7 @@ values
 ('Maximo', 'Rodriguez', '1777888999', 'maxz@example.com', '<HASH>', '45454566', 2),
 ('Rodrigo', 'Chavez', '1112223334', 'rodri@example.com', '<HASH>', '54545477', 3),  
 ('Lucia', 'DeLuque', '1122223333', 'luciz@example.com', '<HASH>', '22333444', NULL), 
-('Jesus', 'Salvador', '1111111110', 'dios@example.com', '<HASH>', '00000001', NULL); 
+('Admin', 'Demo', '1111111110', 'dios@example.com', '<HASH>', '00000001', NULL); 
 
 -- se insertaron usuarios de prueba.
 -- password_hash va el hash de bcrypt generado en Python.

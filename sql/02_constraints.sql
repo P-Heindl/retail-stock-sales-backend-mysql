@@ -61,3 +61,15 @@ alter table rol
     
 alter table categoria
 	add constraint uq_categoria_nombre unique (nombre_categoria);
+    
+-- verificamos si el producto se sigue vendiendo o si el usuario/proveedor se le sigue vendiendo/comprando.
+-- utiliza tinyint que funciona como un booleano, ocupando 1 byte solamente, 0 inactivo y 1 activo.
+    
+alter table producto
+	add constraint chk_producto_activo check (activo in (0,1));
+    
+alter table usuario
+	add constraint chk_usuario_activo check (activo in (0,1));
+    
+alter table proveedor
+	add constraint chk_proveedor_activo check (activo in (0,1));

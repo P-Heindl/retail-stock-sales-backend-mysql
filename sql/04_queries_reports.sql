@@ -23,11 +23,11 @@ st.cantidad as cantidad,
 st.stock_minimo as stock_minimo,
 s.nombre_sucursal as Sucursal
 from producto as p
-left join stock as st
+join stock as st
 	on st.producto_id_producto = p.id_producto
-left join sucursal as s
+join sucursal as s
 	on st.sucursal_id_sucursal = s.id_sucursal
-where st.cantidad = 0 or st.cantidad < st.stock_minimo;
+where st.cantidad = 0 or st.cantidad > st.stock_minimo;
 
 
 -- Usuarios y sus roles (con JOIN entre usuario, rol_usuario y rol, para ver quién tiene más de un rol).
