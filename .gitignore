@@ -1,0 +1,12 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Variables de entorno y secretos
+.env
+
+# Backups de MySQL Workbench
+*.bak
