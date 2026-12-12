@@ -17,7 +17,7 @@ from sqlalchemy.engine import URL
 from sqlalchemy.exc import SQLAlchemyError
 
 # load_dotenv viene del paquete de pip y lee el archivo .env
-# create_engine crea el adiministrador de conexiones
+# create_engine crea el administrador de conexiones
 # text convierte el texto string en consulta SQL para que SQLAlchemy lo pueda ejecutar
 # URL arma la direccion de conexion 
 # SQLAlchemyError es la clase base de todas las excepciones de SQLAlchemy, atrapa errores de db
@@ -29,7 +29,7 @@ load_dotenv()
 
 
 # definimos la funcion requerida que contiene un nombre de tipo string y retorna un string
-# el guion bajo _ es una convecion indicando que es una funcion privada, no se debe usar fuera de este modulo
+# el guion bajo _ es una convencion indicando que es una funcion privada, no se debe usar fuera de este modulo
 # sirve para DB_HOST, DB_NAME, DB_USER y para DB_PASSWORD
 def _requerida(nombre:str) -> str:
     """Devuelve una variable de entorno obligatoria o falla si no existe con un mensaje claro"""
@@ -72,13 +72,13 @@ DATABASE_URL = URL.create(
 # fabrica y gestiona conexiones fisicas, 
 # las mantiene abiertas, reutilizables y cerrandolas cuando no se usan
 # pool_pre_ping verifica la validación de la conexion antes de usarla, cederla o
-# renovarla, para evitar errores por deconexion o caidas del servidor
+# renovarla, para evitar errores por desconexion o caidas del servidor
 # existe un solo engine y todos los modulos que importan comparten su pool
 engine = create_engine(DATABASE_URL, pool_pre_ping = True)
 
 
 
-# definimos una funcion que verifique si la conexcion se cumplio correctamente
+# definimos una funcion que verifique si la conexion se cumplio correctamente
 # devuelve true si pudo ejecutarlo
 # devuelve false si hubo un error de conexion
 # usamos engine.connect que toma una conexion del pool
